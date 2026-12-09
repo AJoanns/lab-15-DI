@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+
+Disallow: /admin/
+Disallow: /privado/
+
+Sitemap: https://lab-15-di.vercel.app/sitemap.xml
